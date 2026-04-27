@@ -39,7 +39,7 @@ with col1:
         nombre = st.text_input("Nombre o ID del Estudiante")
         carrera = st.selectbox("Carrera", ["Ingeniería", "Medicina", "Derecho", "Diseño", "Artes"])
         habito = st.selectbox("Hábito", ["Estudio", "Sueño", "Ejercicio"])
-        valor = st.number_input("Cantidad (Páginas / Horas / Minutos)", min_value=0, step=1)
+        valor = st.number_input("Cantidad de tiempo dedicado", min_value=0, step=1)
         
         enviar = st.form_submit_button("Guardar en la Nube")
 
